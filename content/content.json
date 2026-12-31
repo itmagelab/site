@@ -146,6 +146,13 @@
                 "label": "VoiceIDE",
                 "url": "https://voiceide.ru"
               }
+            },
+            {
+              "text": "— ещё один мой личный пет-проект.",
+              "link": {
+                "label": "td.0ae.ru",
+                "url": "https://td.0ae.ru"
+              }
             }
           ],
           "link": null,
@@ -374,6 +381,13 @@
               "link": {
                 "label": "VoiceIDE",
                 "url": "https://voiceide.ru"
+              }
+            },
+            {
+              "text": "— another personal side project of mine.",
+              "link": {
+                "label": "td.0ae.ru",
+                "url": "https://td.0ae.ru"
               }
             }
           ],
