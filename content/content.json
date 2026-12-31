@@ -148,10 +148,17 @@
               }
             },
             {
-              "text": "— ещё один мой личный пет-проект.",
+              "text": "— конструктор документов: заполняете разделы по шагам и скачиваете готовый договор купли-продажи автомобиля или аренды жилья в PDF. Документ собирается прямо в браузере, данные остаются на устройстве.",
               "link": {
                 "label": "td.0ae.ru",
                 "url": "https://td.0ae.ru"
+              }
+            },
+            {
+              "text": "— сервис для самоорганизации в живых очередях: занимаете место онлайн, следите за продвижением в реальном времени и вычёркиваете себя в один клик.",
+              "link": {
+                "label": "inline.0ae.ru",
+                "url": "https://inline.0ae.ru"
               }
             }
           ],
@@ -384,10 +391,17 @@
               }
             },
             {
-              "text": "— another personal side project of mine.",
+              "text": "— a document builder: fill in the sections step by step and download a ready PDF of a car sale or housing rental agreement. The document is generated right in the browser and the data stays on your device.",
               "link": {
                 "label": "td.0ae.ru",
                 "url": "https://td.0ae.ru"
+              }
+            },
+            {
+              "text": "— a lightweight service for self-organising live queues: reserve a place online, follow your progress in real time, and remove yourself with one click.",
+              "link": {
+                "label": "inline.0ae.ru",
+                "url": "https://inline.0ae.ru"
               }
             }
           ],
