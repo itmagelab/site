@@ -38,6 +38,14 @@ test("подвал ссылается на сайт VoiceIDE", () => {
     }
 });
 
+test("уровень навыка показан шкалой из пяти делений", () => {
+    const html = renderPage({ lang: "ru", content });
+    assert.ok(html.includes('aria-label="уровень 5 из 5"'));
+    assert.ok(html.includes('aria-label="уровень 4 из 5"'));
+    const kubernetes = content.ru.portfolio.skills.find((skill) => skill.name === "Kubernetes");
+    assert.equal(kubernetes.level, 80);
+});
+
 test("пустое поле в контенте ломает проверку", () => {
     const broken = structuredClone(content);
     broken.ru.hero.badge = "";

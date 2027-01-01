@@ -175,43 +175,43 @@
       "skills": [
         {
           "name": "Linux Administration",
-          "level": 98
+          "level": 100
         },
         {
           "name": "Docker",
-          "level": 98
+          "level": 100
         },
         {
           "name": "Podman",
-          "level": 90
+          "level": 100
         },
         {
           "name": "Kubernetes",
-          "level": 90
+          "level": 80
         },
         {
           "name": "Cloud Services",
-          "level": 95
+          "level": 100
         },
         {
           "name": "CI/CD (GitLab)",
-          "level": 95
+          "level": 100
         },
         {
           "name": "Terraform / IaC",
-          "level": 95
+          "level": 100
         },
         {
           "name": "Rust / Ruby / Bash",
-          "level": 90
+          "level": 100
         },
         {
           "name": "Monitoring (Prometheus, Grafana)",
-          "level": 85
+          "level": 80
         },
         {
           "name": "Ansible / Puppet / Configuration Management",
-          "level": 95
+          "level": 100
         }
       ]
     },
@@ -418,43 +418,43 @@
       "skills": [
         {
           "name": "Linux Administration",
-          "level": 98
+          "level": 100
         },
         {
           "name": "Docker",
-          "level": 98
+          "level": 100
         },
         {
           "name": "Podman",
-          "level": 90
+          "level": 100
         },
         {
           "name": "Kubernetes",
-          "level": 90
+          "level": 80
         },
         {
           "name": "Cloud Services",
-          "level": 95
+          "level": 100
         },
         {
           "name": "CI/CD (GitLab)",
-          "level": 95
+          "level": 100
         },
         {
           "name": "Terraform / IaC",
-          "level": 95
+          "level": 100
         },
         {
           "name": "Rust / Ruby / Bash",
-          "level": 90
+          "level": 100
         },
         {
           "name": "Monitoring (Prometheus, Grafana)",
-          "level": 85
+          "level": 80
         },
         {
           "name": "Ansible / Puppet / Configuration Management",
-          "level": 95
+          "level": 100
         }
       ]
     },

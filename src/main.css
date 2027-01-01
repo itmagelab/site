@@ -532,7 +532,7 @@ a:hover {
 }
 
 /* Навыки разложены в две ведомости, пока для них хватает ширины:
-   длинные названия и словесный уровень остаются в одной строке. */
+   длинные названия и шкала уровня остаются в одной строке. */
 .skills {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr));
@@ -549,14 +549,25 @@ a:hover {
     font-size: 0.97rem;
 }
 
-/* Уровень словами: проценты владения инструментом ничего не измеряют. */
-.skill__level {
-    font-family: var(--font-mono);
-    font-size: 0.72rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    color: var(--muted);
-    white-space: nowrap;
+/* Уровень показан тихой шкалой из пяти делений в цвет линейки и акцента:
+   проценты владения инструментом ничего не измеряют, поэтому шкала
+   работает как разметка на печатной странице, а не как индикатор. */
+.skill__scale {
+    display: inline-flex;
+    align-items: center;
+    align-self: center;
+    gap: 0.22rem;
+    flex: none;
+}
+
+.skill__step {
+    width: 1.15rem;
+    height: 3px;
+    background: var(--rule);
+}
+
+.skill__step--on {
+    background: var(--accent);
 }
 
 /* --- Контакты ----------------------------------------------------------- */

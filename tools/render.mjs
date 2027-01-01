@@ -15,7 +15,7 @@ export const UI = {
         sections: "Разделы страницы",
         links: "Быстрые ссылки",
         photo: "Фотография",
-        levels: { core: "основной инструмент", strong: "уверенно", working: "рабочий уровень" },
+        level: (filled, total) => `уровень ${filled} из ${total}`,
     },
     en: {
         skip: "Skip to content",
@@ -24,7 +24,7 @@ export const UI = {
         sections: "Page sections",
         links: "Quick links",
         photo: "Photo",
-        levels: { core: "core tool", strong: "confident", working: "working level" },
+        level: (filled, total) => `level ${filled} of ${total}`,
     },
 };
 
@@ -46,17 +46,24 @@ const telHref = (phone) => `tel:${String(phone).replace(/[^\d+]/g, "")}`;
 /** Приводит путь из контента к относительному пути внутри страницы. */
 const asset = (base, path) => base + String(path).replace(/^\.?\//, "");
 
+/** Число делений в шкале уровня навыка. */
+const SCALE_STEPS = 5;
+
 /**
- * Переводит числовой уровень владения в слова.
+ * Рисует уровень навыка тихой шкалой из пяти делений.
  *
- * Проценты у навыков ничего не измеряют, поэтому в разметку попадает
- * словесная оценка, а исходное число остаётся только в контенте.
+ * Проценты в контенте ничего не измеряют, поэтому на страницу попадает
+ * только шкала, а числовая оценка остаётся в подписи для скринридеров.
  */
-function levelWord(lang, level) {
-    const levels = UI[lang].levels;
-    if (level >= 95) return levels.core;
-    if (level >= 90) return levels.strong;
-    return levels.working;
+function renderScale(lang, level) {
+    const perStep = 100 / SCALE_STEPS;
+    const filled = Math.min(SCALE_STEPS, Math.max(0, Math.round(level / perStep)));
+    const steps = Array.from(
+        { length: SCALE_STEPS },
+        (_, index) => `<span class="skill__step${index < filled ? " skill__step--on" : ""}"></span>`,
+    ).join("");
+    const label = UI[lang].level(filled, SCALE_STEPS);
+    return `<span class="skill__scale" role="img" aria-label="${esc(label)}">${steps}</span>`;
 }
 
 function renderDescription(item) {
@@ -168,7 +175,7 @@ ${project.technologies.map((tech) => `                            <li>${esc(tech
             (skill) => `
                         <li class="skill">
                             <span>${esc(skill.name)}</span>
-                            <span class="skill__level">${levelWord(portfolio.lang, skill.level)}</span>
+                            ${renderScale(portfolio.lang, skill.level)}
                         </li>`,
         )
         .join("");
